@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<title>Quiet Cards</title>
+<title>Word Steps</title>
 <style>
   :root{
     --bg:#f7f5f1; --card:#ffffff; --ink:#2b2b2b; --muted:#7a7570;
@@ -211,7 +211,7 @@
 <!-- ============ SETUP ============ -->
 <div class="screen on" id="s-setup">
   <div class="wrap">
-    <h1>Quiet Cards</h1>
+    <h1>Word Steps</h1>
     <p class="sub">Practice that watches for fatigue and stops before the shutdown — not after.</p>
 
     <div class="field">
@@ -658,7 +658,7 @@ $("photofile").addEventListener("change", function(){
 
 $("savedeck").addEventListener("click", function(){
   var out = S.deck.map(function(c){ return {word:c.word, emoji:c.emoji, img:c.img}; });
-  dl(JSON.stringify({v:1, deck:out}, null, 1), "quiet-cards-deck.json", "application/json");
+  dl(JSON.stringify({v:1, deck:out}, null, 1), "word-steps-deck.json", "application/json");
 });
 $("loaddeck").addEventListener("click", function(){ $("deckfile").click(); });
 $("deckfile").addEventListener("change", function(){
@@ -1128,7 +1128,7 @@ $("exportbtn").addEventListener("click", function(){
   rows.push("");
   rows.push("# breaks," + S.breaks);
   rows.push("# ended," + '"' + (S.ended || "complete").replace(/"/g,"'") + '"');
-  dl(rows.join("\n"), "quiet-cards-session.csv", "text/csv");
+  dl(rows.join("\n"), "word-steps-session.csv", "text/csv");
 });
 
 /* ---------------- boot ---------------- */
