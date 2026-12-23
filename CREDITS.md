@@ -1,7 +1,11 @@
 # Credits
 **Pictures** (`pics.js`): Microsoft Fluent Emoji, Copyright (c) Microsoft Corporation, packaged by LobeHub as `@lobehub/fluent-emoji-3d`, Copyright (c) 2023 LobeHub. Both under the MIT License, below. The coloring pages are made from the same pictures. The dinosaurs were drawn for this app.
 
-**Voice** (`voice.js`): made with Kokoro, an open text-to-speech model (Apache License 2.0). It is a synthetic voice, not a recording of a person.
+**Voice** (`voice.js`, `voice-cards.js`): made with Kokoro, an open text-to-speech model (Apache License 2.0). It is a synthetic voice, not a recording of a person.
+
+**Letter and number shapes**: drawn from the Fredoka font, Copyright The Fredoka Project Authors, SIL Open Font License 1.1.
+
+**Music**: traditional public-domain tunes, played by the app itself.
 
 ## MIT License
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
